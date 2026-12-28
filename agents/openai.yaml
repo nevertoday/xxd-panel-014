@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-014"
-  short_description: "纸艺浮雕志：把照片重构成看得见折痕、切边和纸纤维的当代折纸雕塑"
+  short_description: "折痕大字母·立体折纸·展厅微缩景：把照片重构成看得见折痕、切边和纸纤维的当代折纸雕塑"
   default_prompt: "Use $xxd-panel-014 to turn my photo into Paper Relief Journal artwork."
 
 policy:

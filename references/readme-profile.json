@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 014｜Paper Relief Journal: rebuilds the subject of a photo as a tactile contemporary folded-paper sculpture and paper-cut collage — folds, facets, layers, nesting and joined paper pieces that keep it instantly recognisable — composed off-centre around its own weight and direction with wide whitespace, in a vivid but harmonious set of paper colours drawn from the photo on a cream, light grey or soft pastel ground, lit by soft diffused light that shows paper fibre, creases, cut edges, thickness and natural shadows, with a short title built from folded paper strips that arcs, runs along an axis or hugs the form, plus a few tiny editorial notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-014 or asks for folded-paper sculpture, origami relief or paper-cut collage from a photo.",
-  "short_description": "纸艺浮雕志：把照片重构成看得见折痕、切边和纸纤维的当代折纸雕塑",
+  "short_description": "折痕大字母·立体折纸·展厅微缩景：把照片重构成看得见折痕、切边和纸纤维的当代折纸雕塑",
   "zh-CN": {
-    "name": "纸艺浮雕志",
+    "name": "折痕大字母·立体折纸·展厅微缩景",
+    "old_name": "纸艺浮雕志",
+    "open": "像有人拿着刻刀和彩纸，照着原图折出了一座桌面沙盘，连大标题都立出了棱角。",
+    "points": [
+      {
+        "title": "大字旁边停着小纸船",
+        "text": "富士山那张，从雪顶借来浅粉，搭浅青绿折出半山高的大字。右下角添了只小纸船。大小一拉开，平叠的彩纸就有了山远水近的景深。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "纸棱带着通道往前穿",
+        "text": "千本鸟居那张，橘红和黑纸裁得边角利落。门框往深处缩，前景的灰纸斜铺向左下角。静止的纸块接成斜线，通道倒像还在往前穿行。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "提示词里的「折叠纸片」专门管标题，让字母也折出棱角和阴影。自己写时，把字放进同一种材质和光里。再写清它贴着主体怎么摆，字画就合在一个空间。",
+    "trick_prompt": "主体用多层彩纸折叠拼贴，主标题也由折叠纸片沿轮廓排布；浅色纸底大留白，柔光带出纸纤维和切边阴影。",
+    "when": "轮廓分明、色块干净的照片：一座山、一座塔、一排门洞，或一张网页价目表。",
     "tagline": "把照片重构成一件看得见折痕、切边和纸纤维的当代折纸雕塑。",
     "look": "主体用折叠、切面、层叠、嵌套和纸片拼接重新概括，有清楚的几何结构和真实的手工体量，仍一眼认得出是谁。构图跟着主体自己的重心和走势排，可以偏心、局部裁切或向一侧延展，四周是大片留白，辅助纸片只做承托。颜色从照片里取最有辨识度的几种，转成协调又鲜明的纸张色组，背景是米白、浅灰或柔和粉彩；柔和漫射光照出纸纤维、折痕、切边、纸的厚度和自然阴影。主标题由折叠纸条拼成，可以拱形环绕或贴着轮廓，旁边只配几行极小的编辑小字。",
     "traits": [
