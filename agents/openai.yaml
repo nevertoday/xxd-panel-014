@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-014"
   short_description: "折痕大字母·立体折纸·展厅微缩景：把照片重构成看得见折痕、切边和纸纤维的当代折纸雕塑"
-  default_prompt: "Use $xxd-panel-014 to turn my photo into Paper Relief Journal artwork."
+  default_prompt: "Use $xxd-panel-014 to turn my photo into Creased Big Letters artwork."
 
 policy:
   allow_implicit_invocation: true

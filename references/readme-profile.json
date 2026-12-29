@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 014｜Paper Relief Journal: rebuilds the subject of a photo as a tactile contemporary folded-paper sculpture and paper-cut collage — folds, facets, layers, nesting and joined paper pieces that keep it instantly recognisable — composed off-centre around its own weight and direction with wide whitespace, in a vivid but harmonious set of paper colours drawn from the photo on a cream, light grey or soft pastel ground, lit by soft diffused light that shows paper fibre, creases, cut edges, thickness and natural shadows, with a short title built from folded paper strips that arcs, runs along an axis or hugs the form, plus a few tiny editorial notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-014 or asks for folded-paper sculpture, origami relief or paper-cut collage from a photo.",
+  "skill_description": "XXD Panel 014｜Creased Big Letters · 3D Origami · Gallery Diorama: rebuilds the subject of a photo as a tactile contemporary folded-paper sculpture and paper-cut collage — folds, facets, layers, nesting and joined paper pieces that keep it instantly recognisable — composed off-centre around its own weight and direction with wide whitespace, in a vivid but harmonious set of paper colours drawn from the photo on a cream, light grey or soft pastel ground, lit by soft diffused light that shows paper fibre, creases, cut edges, thickness and natural shadows, with a short title built from folded paper strips that arcs, runs along an axis or hugs the form, plus a few tiny editorial notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-014 or asks for folded-paper sculpture, origami relief or paper-cut collage from a photo. Formerly Paper Relief Journal.",
   "short_description": "折痕大字母·立体折纸·展厅微缩景：把照片重构成看得见折痕、切边和纸纤维的当代折纸雕塑",
   "zh-CN": {
     "name": "折痕大字母·立体折纸·展厅微缩景",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Paper Relief Journal",
+    "name": "Creased Big Letters · 3D Origami · Gallery Diorama",
+    "old_name": "Paper Relief Journal",
+    "open": "It looks as if someone took a craft knife and coloured paper and folded a tabletop model straight from the photo. Even the big title stands out in crisp, angled folds.",
+    "points": [
+      {
+        "title": "A small paper boat by the big letters",
+        "text": "In the Mount Fuji one, pale pink borrowed from the snow peak pairs with pale blue-green to form big folded letters half as tall as the mountain. A small paper boat sits in the bottom right. That contrast in scale gives flat, layered coloured paper a clear sense of depth, with the peak far back and the water up close.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "Paper edges drive the tunnel forward",
+        "text": "In the Senbon Torii one, orange-red and black paper is cut with crisp, clean edges. The gate frames grow smaller step by step into the distance while grey foreground paper sweeps diagonally towards the bottom-left corner. Those static paper blocks line up along diagonals, making the tunnel feel as if it's still pushing forward.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "In the prompt, “folded paper pieces” is specifically for the title, so the letters get crisp creases and shadows too. When you write your own, give the text the same material and light as the image. Spell out how it sits against the subject, and type and picture share a single space.",
+    "trick_prompt": "Layered 3D origami collage of coloured paper for the subject, with the main title also made of folded paper pieces arranged along the silhouette. Generous negative space on a pale paper ground, with soft light bringing out the paper fibres and cut-edge shadows.",
+    "when": "Photos with crisp outlines and clean blocks of colour: a mountain, a tower, a row of doorways, or a webpage pricing table.",
     "tagline": "Rebuilds a photo as a contemporary folded-paper sculpture where you can see creases, cut edges and paper fibre.",
     "look": "The subject is re-formed through folds, facets, layers, nesting and joined paper pieces, with clear geometric structure and real handmade volume, and is still recognisable at a glance. The composition follows the subject's own weight and direction: off-centre, partly cropped or stretching to one side, with wide whitespace and supporting paper pieces that only hold it up. The most characteristic colours of the photo become a harmonious but vivid set of papers on a cream, light grey or soft pastel ground, and soft diffused light picks out the fibre, creases, cut edges, thickness and natural shadows. The main title is built from folded paper strips that arch around or follow the outline, with only a few tiny editorial notes beside it.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "ペーパーレリーフ手帳",
-    "tagline": "写真を、折り目や切り口、紙の繊維まで見える現代の折り紙彫刻に組み直します。",
+    "name": "折り目のある大きな文字・立体折り紙・展示室のジオラマ",
+    "old_name": "ペーパーレリーフ手帳",
+    "open": "誰かがカッターとカラーペーパーを手に、元の写真をもとに卓上のジオラマを折り上げたようです。大きなタイトルまで、折り目でくっきり角が立っています。",
+    "points": [
+      {
+        "title": "大きな文字のそばに小さな紙の船",
+        "text": "富士山の1枚では、雪の山頂から拾った淡いピンクに淡い青緑を合わせ、山の半分ほどの高さの大きな文字を折っています。右下には小さな紙の船が1つ添えられています。大きさに差をつけることで、平らに重ねたカラーペーパーにも、遠くの山と手前の水という奥行きが生まれます。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "紙の折り目が奥へ導く通路",
+        "text": "千本鳥居の1枚では、オレンジレッドと黒の紙を角まできりっと切り出しています。門の枠が奥に向かって小さくなり、手前のグレーの紙は左下に向かって斜めに敷かれています。止まっているはずの紙の塊がつながって斜めの線になり、通路そのものがいまも奥へ突き抜けているように見えます。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "プロンプトの「折った紙片」はタイトル専用の指定で、文字にも角と影をつけています。自分で書くときは、文字を絵と同じ素材と光の中に入れます。さらに、被写体に沿わせてどう置くかまで書き添えると、文字と絵が1つの空間になじみます。",
+    "trick_prompt": "被写体は多層のカラーペーパーを使った折り紙コラージュにし、メインタイトルも折った紙片で輪郭に沿わせて配置。淡い色の紙の背景に大きな余白をとり、柔らかな拡散光で紙の繊維と切断面の影を引き出す。",
+    "when": "輪郭がくっきりして色面がすっきりした写真に向いています。山1つ、塔1つ、1列に並ぶ門、あるいはウェブページの料金表などです。",
+    "tagline": "写真を、折り目や切り口、紙の繊維まで見える現代の折り紙彫刻に再構成します。",
     "look": "主役を折り、切り面、重ね、入れ子、紙片の継ぎ合わせで作り直し、はっきりした幾何学的な構造と本物の手仕事の量感を持たせつつ、一目でそれとわかるようにします。構図は主役自身の重心と流れに従い、片寄せたり、一部を切ったり、一方向へ伸ばしたりして、まわりに大きな余白をとり、補助の紙片は支えるだけです。写真のいちばん特徴的な色を、調和しつつ鮮やかな紙の色の組み合わせにし、地はクリーム、淡いグレー、やわらかなパステルです。やわらかな拡散光が紙の繊維、折り目、切り口、厚み、自然な影を浮かび上がらせます。メインのタイトルは折った紙の帯でつくり、アーチ状に囲んだり輪郭に沿わせたりし、横にはごく小さな編集的な文字を数行だけ添えます。",
     "traits": [
-      "折りの切り面",
-      "重ねと入れ子",
+      "折り目で作る面",
+      "重なりと入れ子",
       "紙の繊維",
-      "立体ペーパーアート",
-      "読める文字"
+      "立体折り紙",
+      "読みやすい文字"
     ],
     "good": [
       "輪郭と量感のはっきりした主役：キツネ、鶴、クジラ、塔",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "종이 부조 저널",
-    "tagline": "사진을 접힌 자국과 자른 면, 종이 섬유까지 보이는 현대 종이접기 조각으로 다시 만듭니다.",
+    "name": "접힌 큰 글자 · 입체 종이접기 · 전시관 미니어처",
+    "old_name": "종이 부조 저널",
+    "open": "누군가 커터칼과 색지를 들고 원본 사진을 보며 탁상 디오라마처럼 접어 낸 그림이에요. 큰 제목까지 종이 각이 또렷하게 서 있어요.",
+    "points": [
+      {
+        "title": "큰 글자 옆에 놓인 작은 종이배",
+        "text": "후지산 그림에서는 눈 덮인 정상에서 연분홍을 빌려 오고, 연청록과 맞춰 산 절반 높이의 큰 글자를 접었어요. 오른쪽 아래에는 작은 종이배 하나를 놓았어요. 크기 차이를 확 벌려 놓으니, 평평하게 겹친 색지에도 산은 멀고 물은 가까운 깊이감이 생겨요.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "종이 모서리를 따라 뻗는 통로",
+        "text": "센본 도리이 그림에서는 주홍색과 검정 종이의 모서리를 날렵하게 잘랐어요. 문틀은 안쪽으로 갈수록 작아지고, 앞쪽의 회색 종이는 왼쪽 아래로 비스듬히 펼쳐졌어요. 가만히 있는 종이 조각들이 사선으로 이어지면서, 통로가 계속 앞으로 뚫고 나가는 것처럼 보여요.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "프롬프트의 '접힌 종잇조각'은 제목을 맡아서 글자에도 각과 그림자를 만들어요. 직접 쓸 때는 글자를 같은 소재와 빛 안에 두고, 주 피사체에 어떻게 붙여 배치할지까지 적어 주세요. 그래야 글자와 그림이 한 공간에 자연스럽게 놓여요.",
+    "trick_prompt": "주 피사체는 여러 겹의 색지로 입체 종이접기 콜라주 구성, 주 제목도 접힌 종잇조각으로 윤곽을 따라 배치. 옅은 색 종이 배경과 넓은 여백, 부드러운 확산광으로 종이 섬유와 절단면 그림자를 살림.",
+    "when": "윤곽이 또렷하고 색면이 깔끔한 사진에 잘 맞아요. 산 하나, 탑 하나, 줄지어 선 문틀이나 웹 페이지 가격표 같은 것들이요.",
+    "tagline": "접힌 자국과 절단면, 종이 섬유가 보이는 현대 종이접기 조각품으로 사진을 재구성합니다.",
     "look": "주인공을 접기, 자른 면, 겹침, 끼워 넣기, 종이 조각 잇기로 다시 빚어, 분명한 기하 구조와 진짜 손작업의 부피를 주면서도 한눈에 알아보게 합니다. 구도는 주인공 자체의 무게중심과 흐름을 따라 한쪽으로 치우치거나, 일부를 자르거나, 한 방향으로 뻗게 하고, 둘레에 넓은 여백을 두며 보조 종이 조각은 받쳐 주는 역할만 합니다. 사진에서 가장 특징적인 색을 조화로우면서도 선명한 종이 색 묶음으로 바꾸고, 바탕은 크림색, 연회색, 부드러운 파스텔입니다. 부드러운 확산광이 종이 섬유, 접힌 자국, 자른 면, 두께, 자연스러운 그림자를 드러냅니다. 메인 제목은 접은 종이 띠로 만들어 아치처럼 두르거나 윤곽을 따르게 하고, 옆에는 아주 작은 편집 글자 몇 줄만 둡니다.",
     "traits": [
-      "접힌 면",
-      "겹침과 끼워 넣기",
+      "접혀 각진 면",
+      "겹침과 맞물림",
       "종이 섬유",
-      "입체 종이 공예",
-      "읽히는 글자"
+      "입체 종이공예",
+      "잘 읽히는 글자"
     ],
     "good": [
       "윤곽과 덩어리가 분명한 주인공: 여우, 학, 고래, 탑",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "دفتر النقش الورقي البارز",
-    "tagline": "يعيد بناء الصورة منحوتةً معاصرة من الورق المطوي تظهر فيها الثنيات وحواف القص وألياف الورق.",
+    "name": "حروف ضخمة مطوية · طي ورق ثلاثي الأبعاد · مجسم معرض مصغر",
+    "old_name": "دفتر النقش الورقي البارز",
+    "open": "كأن شخصاً أمسك مشرطاً وورقاً ملوناً، وطوى منه فوق طاولة مجسماً مصغراً يحاكي الصورة الأصلية. حتى العنوان الضخم خرج بزوايا بارزة.",
+    "points": [
+      {
+        "title": "قارب ورقي صغير قرب العنوان",
+        "text": "في صورة جبل فوجي، جاء الوردي الفاتح من القمة الثلجية، واقترن بالأخضر المزرق الفاتح لطيّ عنوان بحجم كبير يبلغ نصف ارتفاع الجبل. وفي الزاوية السفلية اليمنى أُضيف قارب ورقي صغير. هذا الفارق في الحجم منح طبقات الورق الملون المسطحة عمقاً يجعل الجبل بعيداً والماء قريباً.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "حواف الورق تدفع الممر للأمام",
+        "text": "في صورة بوابات سينبون توري، قُصّ الورق البرتقالي المحمر والورق الأسود بحواف وزوايا حادة. تصغر إطارات البوابات نحو العمق، بينما يمتد الورق الرمادي في المقدمة مائلاً نحو الزاوية السفلية اليسرى. هذه القطع الثابتة تتصل لتشكّل خطوطاً مائلة، فيبدو الممر كأنه لا يزال يندفع نحو الأمام.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "عبارة «قصاصات ورق مطوية» في الموجّه تتولى العنوان وحده، فتمنح الحروف زوايا مطوية وظلالاً. عند كتابة موجّهك، اجعل النص من الخامة نفسها وتحت الإضاءة نفسها. ثم حدّد كيفية ترتيبه بمحاذاة الموضوع، فيجتمع النص والصورة في فضاء واحد.",
+    "trick_prompt": "كولاج متعدد الطبقات من الورق الملون المطوي للموضوع الرئيسي، والعنوان الرئيسي أيضاً من قصاصات ورق مطوية مرتبة على امتداد الخطوط الخارجية؛ خلفية ورقية فاتحة بمساحات فارغة واسعة، وإضاءة منتشرة ناعمة تُبرز ألياف الورق وظلال الحواف المقطوعة.",
+    "when": "الصور ذات الخطوط الخارجية الواضحة والكتل اللونية النظيفة: جبل، أو برج، أو صف من البوابات، أو صفحة تسعير من موقع إلكتروني.",
+    "tagline": "يعيد بناء الصورة على هيئة منحوتة معاصرة من الورق المطوي تظهر فيها الثنيات والحواف المقطوعة وألياف الورق.",
     "look": "يُعاد تشكيل العنصر بالطيّ والأوجه المقطوعة والطبقات والتداخل ووصل قطع الورق، فتكون له بنية هندسية واضحة وحجم يدوي حقيقي، ويبقى معروفاً من النظرة الأولى. يتبع التكوين ثقل العنصر واتجاهه: منزاحاً عن المركز أو مقصوصاً جزئياً أو ممتداً إلى جهة، مع فراغ واسع، ولا تفعل قطع الورق المساعدة سوى أن تسنده. تتحول أوضح ألوان الصورة إلى مجموعة أوراق متناسقة وزاهية على أرضية كريمية أو رمادية فاتحة أو باستيل ناعم، ويكشف ضوء ناعم منتشر ألياف الورق وثنياته وحواف قصّه وسمكه وظلاله الطبيعية. يُبنى العنوان الرئيسي من شرائط ورق مطوية تلتف كقوس أو تتبع الحدود، ولا يرافقه إلا بضعة سطور تحريرية صغيرة جداً.",
     "traits": [
       "أوجه مطوية",
-      "طبقات وتداخل",
+      "طبقات متراكبة ومتداخلة",
       "ألياف الورق",
-      "نحت ورقي",
-      "كتابة مقروءة"
+      "فن الورق ثلاثي الأبعاد",
+      "نص مقروء"
     ],
     "good": [
       "عناصر واضحة الحدود والكتلة: ثعلب، كركي، حوت، برج",

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 014｜Paper Relief Journal
+# XXD Panel 014｜Creased Big Letters · 3D Origami · Gallery Diorama
 
 **Rebuilds a photo as a contemporary folded-paper sculpture where you can see creases, cut edges and paper fibre.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It looks as if someone took a craft knife and coloured paper and folded a tabletop model straight from the photo. Even the big title stands out in crisp, angled folds.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090118050637090988"><img src="./assets/examples/sample-01.jpg" alt="A small paper boat by the big letters"></a><br><strong>A small paper boat by the big letters</strong><br>In the Mount Fuji one, pale pink borrowed from the snow peak pairs with pale blue-green to form big folded letters half as tall as the mountain. A small paper boat sits in the bottom right. That contrast in scale gives flat, layered coloured paper a clear sense of depth, with the peak far back and the water up close.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090118050637090988"><img src="./assets/examples/sample-04.jpg" alt="Paper edges drive the tunnel forward"></a><br><strong>Paper edges drive the tunnel forward</strong><br>In the Senbon Torii one, orange-red and black paper is cut with crisp, clean edges. The gate frames grow smaller step by step into the distance while grey foreground paper sweeps diagonally towards the bottom-left corner. Those static paper blocks line up along diagonals, making the tunnel feel as if it's still pushing forward.</td>
+  </tr>
+</table>
+
+**Steal this trick:** In the prompt, “folded paper pieces” is specifically for the title, so the letters get crisp creases and shadows too. When you write your own, give the text the same material and light as the image. Spell out how it sits against the subject, and type and picture share a single space.
+
+Copy this line:
+
+> Layered 3D origami collage of coloured paper for the subject, with the main title also made of folded paper pieces arranged along the silhouette. Generous negative space on a pale paper ground, with soft light bringing out the paper fibres and cut-edge shadows.
+
+**When to use it:** Photos with crisp outlines and clean blocks of colour: a mountain, a tower, a row of doorways, or a webpage pricing table.
+
+**Formerly:** Paper Relief Journal<br>**Keywords:** Folded facets · Layering and nesting · Paper fibre · Paper sculpture · Readable lettering
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 014 prompt.
 
-- **What it looks like:** The subject is re-formed through folds, facets, layers, nesting and joined paper pieces, with clear geometric structure and real handmade volume, and is still recognisable at a glance. The composition follows the subject's own weight and direction: off-centre, partly cropped or stretching to one side, with wide whitespace and supporting paper pieces that only hold it up. The most characteristic colours of the photo become a harmonious but vivid set of papers on a cream, light grey or soft pastel ground, and soft diffused light picks out the fibre, creases, cut edges, thickness and natural shadows. The main title is built from folded paper strips that arch around or follow the outline, with only a few tiny editorial notes beside it.
-- **Keywords:** Folded facets · Layering and nesting · Paper fibre · Paper sculpture · Readable lettering
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
